@@ -1,0 +1,1 @@
+Exploratory Data Analysis on the Titanic dataset using Python, Pandas, Matplotlib, and Seaborn to identify trends, patterns, missing values, correlations, and survival insights through statistical analysis and visualizations.
